@@ -14,4 +14,4 @@ See [shared docs index](shared-docs/docs/index.md).
 
 ## Versioning Note
 
-This repository may intentionally remain on an older approved shared docs version while another consumer adopts a newer release.
+This repository intentionally remains on the older approved shared docs baseline `v1.0.0` while another consumer adopts the newer release.
