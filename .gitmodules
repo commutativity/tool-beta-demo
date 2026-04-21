@@ -1,0 +1,3 @@
+[submodule "docs/shared-docs"]
+	path = docs/shared-docs
+	url = https://github.com/commutativity/shared-docs-demo.git
